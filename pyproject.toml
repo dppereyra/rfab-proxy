@@ -25,7 +25,7 @@ dependencies = [
     "opentelemetry-instrumentation-httpx>=0.66b1,<1",
     "opentelemetry-sdk>=1.45,<2",
     "pyyaml>=6.0.3,<7",
-    "sentry-sdk>=2.71,<3",
+    "sentry-sdk>=2.71,<4",
     "uvicorn[standard]>=0.54,<0.55",
 ]
 classifiers = [
